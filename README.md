@@ -10,6 +10,9 @@
 [![React 19](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 ![Tests](https://img.shields.io/badge/Pytest-33%2F33_Passing-22C55E?style=for-the-badge)
 
+[![Author](https://img.shields.io/badge/BUILT_BY-mxcro--exe-0F172A?style=for-the-badge&logo=github)](https://github.com/mxcro-exe)
+[![License](https://img.shields.io/badge/LICENSE-PROPRIETARY_%C2%A9_mxcro-EF4444?style=for-the-badge)](./LICENSE)
+
 </div>
 
 ---
@@ -90,6 +93,15 @@ pytest backend/tests/
 | **`FIREWALL.zip` (67.54 MB)** | Complete packaged folder right inside repo root (also includes `_old_ids/` legacy AegisGate prototype) |
 
 > **Security Note:** Copy `.env.example` to `.env` for local deployment and **replace** the default `SECRET_KEY` placeholder in `docker-compose.yml` before exposing to any network.
+
+---
+
+## License & Author
+
+**Built & Maintained by [mxcro (`mxcro-exe`)](https://github.com/mxcro-exe)**  
+**Copyright © 2026–2027 mxcro (mxcro-exe). All Rights Reserved.**
+
+This project (*PatchShield Enterprise — AI WAF & Virtual Patching Gateway*) is distributed under a **Proprietary Software License — All Rights Reserved**. See [`LICENSE`](./LICENSE) for full terms, third-party exclusions, and authorization contact details.
 
 <div align="center">
 <br/>
