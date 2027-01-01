@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" role="img" aria-label="PatchShield Prove-then-Patch Flow">
+  <defs><filter id="fwsG"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1100" height="220" rx="16" fill="#04100C" stroke="rgba(16,185,129,0.4)"/>
+  <text x="36" y="34" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#34D399">PROVE-THEN-PATCH TRI-TIER PIPELINE (0.00% FALSE POSITIVE TARGET)</text>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="36" y="64" width="190" height="106" rx="12" fill="rgba(239,68,68,0.12)" stroke="#EF4444" stroke-width="1.6"/>
+    <text x="131" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#FCA5A5">Incoming Exploit</text>
+    <text x="131" y="122" text-anchor="middle" font-size="11" fill="#FECACA">SQLi · XSS · SSRF · ReDoS</text>
+    <text x="131" y="142" text-anchor="middle" font-size="10.5" fill="#F87171">Zero-Day CVE Probe</text>
+
+    <rect x="286" y="64" width="210" height="106" rx="12" fill="rgba(16,185,129,0.12)" stroke="#10B981" stroke-width="1.6"/>
+    <text x="391" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#6EE7B7">Tri-Tier AI + DFA</text>
+    <text x="391" y="122" text-anchor="middle" font-size="11" fill="#A7F3D0">Linear DFA · Isolation ML</text>
+    <text x="391" y="142" text-anchor="middle" font-size="10.5" fill="#34D399">Agentic Rule Synthesis</text>
+
+    <rect x="556" y="64" width="210" height="106" rx="12" fill="rgba(245,158,11,0.12)" stroke="#F59E0B" stroke-width="1.6"/>
+    <text x="661" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#FDE68A">Isolated Sandbox</text>
+    <text x="661" y="122" text-anchor="middle" font-size="11" fill="#FEF3C7">Blocks exploit replay</text>
+    <text x="661" y="142" text-anchor="middle" font-size="10.5" fill="#FBBF24">Verifies 0% benign drop</text>
+
+    <rect x="826" y="64" width="236" height="106" rx="12" fill="rgba(0,240,255,0.12)" stroke="#00F0FF" stroke-width="1.8"/>
+    <text x="944" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#67E8F9">OS Kernel Hot-Reload</text>
+    <text x="944" y="122" text-anchor="middle" font-size="11" fill="#CFFAFE">Windows WFP · Linux eBPF</text>
+    <text x="944" y="142" text-anchor="middle" font-size="10.5" fill="#22D3EE">P99 &lt; 0.84 ms · Live Logs</text>
+  </g>
+  <line x1="226" y1="117" x2="286" y2="117" stroke="#EF4444" stroke-width="2.5"/>
+  <line x1="496" y1="117" x2="556" y2="117" stroke="#10B981" stroke-width="2.5"/>
+  <line x1="766" y1="117" x2="826" y2="117" stroke="#00F0FF" stroke-width="2.5"/>
+  <circle r="5" fill="#34D399" filter="url(#fwsG)"><animateMotion dur="2.8s" repeatCount="indefinite" path="M131,117 L944,117"/></circle>
+  <text x="550" y="198" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#6EE7B7">REACT 19 DUAL-MODE UI: SECOPS PRO  ↔  SHOPKEEPER SIMPLE MODE (ENGLISH · தமிழ் · हिंदी)</text>
+</svg>

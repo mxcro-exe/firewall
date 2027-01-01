@@ -1,26 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="PATCHSHIELD ENTERPRISE WAF · BUILT BY MXCRO-EXE">
-  <defs>
-    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.9"/>
-    </linearGradient>
-    <clipPath id="fc"><rect width="1200" height="90" rx="14"/></clipPath>
-  </defs>
-  <g clip-path="url(#fc)">
-    <rect width="1200" height="90" fill="#05090C"/>
-    <path d="M0,50 Q150,20 300,50 T600,50 T900,50 T1200,50 L1200,90 L0,90 Z" fill="url(#fg)" opacity="0.22">
-      <animate attributeName="d" dur="7s" repeatCount="indefinite"
-        values="M0,50 Q150,20 300,50 T600,50 T900,50 T1200,50 L1200,90 L0,90 Z;
-                M0,50 Q150,80 300,50 T600,50 T900,50 T1200,50 L1200,90 L0,90 Z;
-                M0,50 Q150,20 300,50 T600,50 T900,50 T1200,50 L1200,90 L0,90 Z"/>
-    </path>
-    <path d="M0,58 Q180,82 360,58 T720,58 T1080,58 T1200,58 L1200,90 L0,90 Z" fill="url(#fg)" opacity="0.34">
-      <animate attributeName="d" dur="9s" repeatCount="indefinite"
-        values="M0,58 Q180,82 360,58 T720,58 T1080,58 T1200,58 L1200,90 L0,90 Z;
-                M0,58 Q180,32 360,58 T720,58 T1080,58 T1200,58 L1200,90 L0,90 Z;
-                M0,58 Q180,82 360,58 T720,58 T1080,58 T1200,58 L1200,90 L0,90 Z"/>
-    </path>
-    <text x="600" y="38" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2" fill="#E2E8F0">PATCHSHIELD ENTERPRISE WAF · BUILT BY MXCRO-EXE</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 66" width="1200" height="66" role="img" aria-label="PatchShield Laser Perimeter Footer">
+  <rect width="1200" height="66" rx="12" fill="#030D09" stroke="rgba(16,185,129,0.45)"/>
+  <line x1="24" y1="54" x2="1176" y2="54" stroke="rgba(16,185,129,0.35)" stroke-width="2"/>
+  <rect x="24" y="51" width="180" height="6" rx="3" fill="#10B981"><animate attributeName="x" values="24;996;24" dur="4.5s" repeatCount="indefinite"/></rect>
+  <text x="600" y="34" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" letter-spacing="2.2" fill="#A7F3D0">PATCHSHIELD WAF · SECURED BY MXCRO-EXE</text>
 </svg>
